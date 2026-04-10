@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DonateBD</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <!-- NavBar Section -->
+    <section
+      class="px-10 py-2 lg:px-28 lg:py-10 sticky top-0 z-50 bg-[#F9F7F3] backdrop-blur-xl shadow-md"
+    >
+      <div class="flex flex-row justify-between">
+        <button
+          class="btn btn-lg bg-[#B4F461]"
+          onclick="window.location.href = 'blog.html'"
+        >
+          Blog
+        </button>
+        <a class="flex items-center gap-4 text-xl font-semibold" href="">
+          <img src="./assets/logo.png" alt="logo img" />Donate Bangladesh
+        </a>
+        <p class="flex items-center gap-2 text-xl font-semibold">
+          <img src="./assets/coin.png" alt="coin img" /><span id="main-amount"
+            >5500</span
+          >
+          <span>BDT</span>
+        </p>
+      </div>
+      <div class="pt-12 text-center">
+        <button id="donation-btn" class="btn btn-lg mr-1">Donation</button>
+        <button id="history-btn" class="btn btn-lg ml-1">History</button>
+      </div>
+    </section>
+
+    <!-- Card section -->
+    <section id="donation-div" class="px-10 py-2 lg:px-28 lg:py-10 flex flex-col gap-6">
+      <!-- First Card -->
+      <div
+        class="border rounded-xl border-gray-100 flex flex-col lg:flex-row shadow-md overflow-hidden"
+      >
+        <img
+          class="m-4 lg:m-6 rounded-xl object-cover"
+          src="./assets/noakhali.png"
+          alt="Image"
+        />
+
+        <div class="m-4 lg:m-6 flex flex-col justify-center">
+          <div
+            class="flex items-center gap-2 bg-[#F3F3F3] border border-gray-100 p-3 lg:p-4 rounded-xl w-fit"
+          >
+            <img
+              src="./assets/coin.png"
+              alt="coin"
+              class="w-6 h-6 lg:w-8 lg:h-8"
+            />
+            <div
+              class="flex items-center gap-2 text-base lg:text-lg font-medium text-gray-700"
+            >
+              <span
+                id="first-card-amnt"
+                class="font-semibold text-lg lg:text-xl"
+                >5000</span
+              >
+              <span>BDT</span>
+            </div>
+          </div>
+
+          <h1 class="font-bold text-lg lg:text-2xl py-3 lg:py-4">
+            Donate for Flood at Noakhali, Bangladesh
+          </h1>
+
+          <p class="pb-4 text-sm lg:text-base text-gray-600">
+            The recent floods in Noakhali have caused significant damage to
+            homes infrastructure. Your donation will help provide essential
+            supplies and to those affected by this disaster. Every contribution,
+            big or small, makes difference.
+          </p>
+
+          <input
+            id="first-input"
+            type="number"
+            placeholder="Write Donation Amount"
+            class="w-full h-12 lg:h-16 px-4 border border-gray-200 rounded-xl mt-2 outline-none focus:border-[#B4F461]"
+          />
+
+          <button
+            id="first-donate-btn"
+            class="btn btn-md lg:btn-lg bg-[#B4F461] border-none w-full mt-4 py-3 lg:py-4 rounded-xl font-bold"
+          >
+            Donate
+          </button>
+        </div>
+      </div>
+
+      <!-- Second card -->
+      <div
+        class="border rounded-xl border-gray-100 flex flex-col lg:flex-row shadow-md overflow-hidden"
+      >
+        <img
+          class="m-4 lg:m-6 rounded-xl object-cover lg:w-1/2"
+          src="./assets/feni.png"
+          alt="Image"
+        />
+
+        <div class="m-4 lg:m-6 flex flex-col justify-center">
+          <div
+            class="flex items-center gap-2 bg-[#F3F3F3] border border-gray-100 p-3 lg:p-4 rounded-xl w-fit"
+          >
+            <img src="./assets/coin.png" alt="coin" class="w-8 h-8" />
+            <div
+              class="flex items-center gap-2 text-lg font-medium text-gray-700"
+            >
+              <span id="second-card-amnt" class="font-semibold text-xl"
+                >5000</span
+              >
+              <span>BDT</span>
+            </div>
+          </div>
+
+          <h1 class="font-bold text-lg lg:text-2xl py-3 lg:py-4">
+            Donate for Flood Relief in Feni, Bangladesh
+          </h1>
+
+          <p class="pb-4 text-sm lg:text-base text-gray-600">
+            The recent floods in Feni have devastated local communities, leading
+            to severe disruption and loss. Your generous donation will help
+            provide immediate aid, including food, clean water, and medical
+            supplies, to those affected by this calamity. Together, we can offer
+            crucial support and help rebuild lives.
+          </p>
+
+          <input
+            id="second-input"
+            type="number"
+            placeholder="Write Donation Amount"
+            class="w-full h-12 lg:h-16 px-4 border border-gray-200 rounded-xl mt-2 focus:outline-none focus:border-[#B4F461]"
+          />
+
+          <button
+            id="second-donate-btn"
+            class="btn btn-md lg:btn-lg bg-[#B4F461] border-none w-full mt-4 py-3 lg:py-4 rounded-xl font-bold"
+          >
+            Donate
+          </button>
+        </div>
+      </div>
+
+      <!-- Third Card -->
+      <div
+        class="border rounded-xl border-gray-100 flex flex-col lg:flex-row shadow-md overflow-hidden"
+      >
+        <img
+          class="m-4 lg:m-6 rounded-xl object-cover lg:w-1/2"
+          src="./assets/quota-protest.png"
+          alt="Image"
+        />
+
+        <div class="m-4 lg:m-6 flex flex-col justify-center">
+          <div
+            class="flex items-center gap-2 bg-[#F3F3F3] border border-gray-100 p-3 lg:p-4 rounded-xl w-fit"
+          >
+            <img src="./assets/coin.png" alt="coin" class="w-8 h-8" />
+            <div
+              class="flex items-center gap-2 text-lg font-medium text-gray-700"
+            >
+              <span id="third-card-amnt" class="font-semibold text-xl"
+                >5000</span
+              >
+              <span>BDT</span>
+            </div>
+          </div>
+
+          <h1 class="font-bold text-lg lg:text-2xl py-3 lg:py-4">
+            Aid for Injured in the Quota Movement
+          </h1>
+
+          <p class="pb-4 text-sm lg:text-base text-gray-600 leading-relaxed">
+            The recent Quota movement has resulted in numerous injuries and
+            significant hardship for many individuals. Your support is crucial
+            in providing medical assistance, rehabilitation, and necessary
+            supplies to those affected.
+          </p>
+
+          <input
+            id="third-input"
+            type="number"
+            placeholder="Write Donation Amount"
+            class="w-full h-12 lg:h-16 px-4 border border-gray-200 rounded-xl mt-2 outline-none focus:border-[#B4F461]"
+          />
+
+          <button
+            id="third-donate-btn"
+            class="btn btn-md lg:btn-lg bg-[#B4F461] border-none w-full mt-4 py-3 lg:py-4 rounded-xl font-bold"
+          >
+            Donate
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history-div" class="px-10 py-2 lg:px-28 lg:py-10 hidden">
+
+    </section>
+
+    <script src="./Js/index.js"></script>
+    <script src="./Js/function.js"></script>
+  </body>
+</html>
